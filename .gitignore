@@ -159,3 +159,19 @@ Desktop.ini
 .plans/
 .reports/
 .temp/
+
+# Match Review local files
+.venv/
+__pycache__/
+.DS_Store
+.env
+.streamlit/secrets.toml
+
+# Model weights and local video files
+*.pt
+*.download
+*.mp4
+*.mov
+
+# Local code backups
+*.py.before-*
