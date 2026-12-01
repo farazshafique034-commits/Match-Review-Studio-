@@ -50,7 +50,3 @@ Open [Match Review on localhost](http://127.0.0.1:8504). The launcher downloads 
 YOLO detects objects and pitch landmarks. ByteTrack links player detections across frames. When enough pitch landmarks are visible, OpenCV uses a homography to map player positions onto a top-down pitch. Streamlit provides the upload and review interface, and FFmpeg encodes the annotated replay.
 
 When pitch alignment is unavailable, the replay can switch to a labeled camera-position view. Spacing measurements are estimates based on the pitch template. Camera cuts, occlusion, and small or blurred players can affect track continuity.
-
-## Credits and license
-
-Match Review adds a browser-based upload, synchronized replay, and export workflow to the football computer vision components from [Roboflow Sports](https://github.com/roboflow/sports). See [LICENSE](LICENSE) for the upstream MIT license and copyright notice.
